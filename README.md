@@ -6,11 +6,11 @@ It connects construction projects, customers, site issues, technicians, and work
 
 ## Application Demonstration
 
-[Download the demonstration video](https://github.com/LilliaParenteau/SiteActionTrace/releases/download/v1.0.0/SiteActionTrace-Demo.mp4)
+[Download the demonstration video](https://github.com/LilliaParenteau/SiteActionTrace/releases/latest/download/SiteActionTrace-Demo.mp4)
 
 The video provides a short walkthrough of the application using synthetic demonstration records. No development tools are required to view it.
 
-[View the v1.0.0 release](https://github.com/LilliaParenteau/SiteActionTrace/releases/tag/v1.0.0)
+[View the latest release](https://github.com/LilliaParenteau/SiteActionTrace/releases/latest)
 
 ## Quick Start
 
@@ -52,18 +52,23 @@ This project was inspired by my experience working for a construction and engine
 ## Screenshots
 
 ### Dashboard
+
 ![Dashboard](Screenshots/dashboard.png)
 
 ### Project Issue Summary
+
 ![Project Issue Summary](Screenshots/dashboard-summary.png)
 
 ### Construction Projects
+
 ![Construction Projects](Screenshots/projects.png)
 
 ### Site Issues
+
 ![Site Issues](Screenshots/site-issues.png)
 
 ### Work Orders
+
 ![Work Orders](Screenshots/work-orders.png)
 
 ## Features
@@ -140,13 +145,20 @@ dotnet test SiteActionTrace.slnx
 - `wwwroot/` — Styles and static assets
 - `SiteActionTrace.Tests/` — Automated tests
 - `Screenshots/` — Application screenshots
+- `LICENSES/` — Additional third-party license documentation
 
 ## Demonstration Data
 
 All demonstration records, including those appearing in earlier versions of this repository, were created for software testing and demonstration purposes. Any resemblance to actual individuals, businesses, properties, or incidents is coincidental.
 
+## Third-Party Components
+
+This application uses ASP.NET Core project template components, Bootstrap, Popper, jQuery, and related validation libraries.
+
+Third-party license information, upstream sources, and direct NuGet dependencies are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The repository distributes source code and static web assets. Required NuGet packages are restored separately during development, building, and testing.
+
 ## Project Scope
 
 Site Action Trace is a locally run application demonstrating C# development, ASP.NET Core MVC, relational database design, CRUD operations, validation, and automated testing.
-
-This is a personal project inspired by professional experience and is not affiliated with or endorsed by any current or former employer.
